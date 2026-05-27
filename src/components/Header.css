@@ -1,0 +1,323 @@
+.header {
+  background-color: var(--bg-white);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--border-color);
+  transition: var(--transition);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  position: relative; /* Anchor for mega menu width */
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+.main-nav a {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--primary-navy);
+  font-size: 0.95rem;
+  padding: 0.5rem 0;
+  position: relative;
+}
+
+.main-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary-green);
+  transition: var(--transition);
+}
+
+.main-nav a:hover {
+  color: var(--primary-green);
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+/* Category Mega Menu styling */
+.has-mega-menu {
+  position: static; /* Let mega menu span the header width */
+}
+
+.mega-menu-trigger {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--primary-navy);
+  font-size: 0.95rem;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: var(--transition);
+}
+
+.mega-menu-trigger:hover {
+  color: var(--primary-green);
+}
+
+.chevron-nav {
+  transition: transform 0.2s ease;
+  color: var(--text-muted);
+}
+
+.has-mega-menu:hover .chevron-nav {
+  transform: rotate(180deg);
+  color: var(--primary-green);
+}
+
+.mega-menu-panel {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--primary-green);
+  border-radius: 0 0 var(--border-radius-md) var(--border-radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 2rem 2.25rem;
+  z-index: 9999;
+  
+  /* Smooth Hover Flyout */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+
+.has-mega-menu:hover .mega-menu-panel {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.mega-menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.mega-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border-right: 1px solid var(--border-color);
+  padding-right: 1.5rem;
+}
+
+.mega-col:nth-child(3), .mega-col:nth-child(6) {
+  border-right: none;
+}
+
+.mega-col h4 {
+  font-size: 1rem;
+  color: var(--primary-navy);
+  font-weight: 700;
+}
+
+.mega-col p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.mega-link {
+  font-size: 0.85rem !important;
+  color: var(--primary-green) !important;
+  font-weight: 700 !important;
+  margin-top: 0.5rem;
+  padding: 0 !important;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.mega-link::after {
+  display: none !important;
+}
+
+.mega-link:hover {
+  color: var(--green-hover) !important;
+}
+
+/* Header Actions */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: var(--primary-navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: var(--transition);
+}
+
+.icon-btn:hover {
+  background: rgba(11, 37, 69, 0.05);
+  color: var(--primary-green);
+}
+
+.cart-btn {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  background-color: var(--primary-green);
+  color: var(--bg-white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(16, 185, 129, 0.4);
+}
+
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--primary-green);
+  color: var(--bg-white);
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--border-radius-sm);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  border: 1px solid var(--primary-green);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.btn-whatsapp:hover {
+  background: var(--green-hover);
+  border-color: var(--green-hover);
+  transform: none;
+}
+
+.mobile-menu-btn {
+  display: none;
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  position: fixed;
+  top: 76px;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 76px);
+  background: var(--bg-white);
+  z-index: 999;
+  transform: translateX(-100%);
+  transition: transform 0.4s cubic-bezier(0.77, 0.2, 0.05, 1);
+  box-shadow: var(--shadow-lg);
+  border-top: 1px solid var(--border-color);
+}
+
+.mobile-drawer.open {
+  transform: translateX(0);
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 2rem;
+}
+
+.mobile-nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mobile-nav a {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--primary-navy);
+  display: block;
+}
+
+.mobile-drawer-footer {
+  margin-top: auto;
+  padding-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.btn-whatsapp-drawer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--primary-green);
+  color: var(--bg-white);
+  padding: 0.85rem;
+  border-radius: var(--border-radius-sm);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+}
+
+.compliance-tag {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+@media (max-width: 991px) {
+  .main-nav, .btn-whatsapp {
+    display: none;
+  }
+  .mobile-menu-btn {
+    display: flex;
+  }
+}

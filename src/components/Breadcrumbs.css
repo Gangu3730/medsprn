@@ -1,0 +1,35 @@
+.breadcrumbs-nav {
+  padding: 1rem 0;
+  background: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.breadcrumbs-container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-family: var(--font-display);
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.breadcrumb-home-link, .breadcrumb-nav-link {
+  color: var(--primary-navy);
+  transition: var(--transition);
+}
+
+.breadcrumb-home-link:hover, .breadcrumb-nav-link:hover {
+  color: var(--primary-green);
+}
+
+.breadcrumb-separator-icon {
+  color: var(--text-light);
+  flex-shrink: 0;
+}
+
+.breadcrumb-active-label {
+  color: var(--primary-green);
+  font-weight: 700;
+}
