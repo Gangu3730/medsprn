@@ -1,0 +1,963 @@
+/* Isolated Styles for Recreated Pharmaceutical Layout */
+
+/* Style Tokens mapping to index.css or direct values */
+:root {
+  --pharma-navy: #0B2545;
+  --pharma-navy-light: #134074;
+  --pharma-navy-dark: #081B33;
+  --pharma-green: #10B981;
+  --pharma-green-hover: #059669;
+  --pharma-green-light: #E6FDF5;
+  --pharma-blue: #0284C7;
+  --pharma-blue-hover: #0369a1;
+  --pharma-bg-light: #F9FAFB;
+  --pharma-bg-white: #FFFFFF;
+  --pharma-text-primary: #1F2937;
+  --pharma-text-muted: #4B5563;
+  --pharma-text-light: #9CA3AF;
+  --pharma-border-color: #E5E7EB;
+}
+
+/* Page wrapper & max-width container */
+.pharma-layout-wrapper {
+  background-color: var(--pharma-bg-white);
+  color: var(--pharma-text-primary);
+  font-family: 'Inter', 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+.pharma-layout-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  width: 100%;
+}
+
+/* Spacing and sections */
+.pharma-layout-section {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--pharma-border-color);
+}
+
+.pharma-layout-section-compact {
+  padding: 2rem 0;
+}
+
+/* Typography & Headers */
+.pharma-layout-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.pharma-layout-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--pharma-navy);
+  margin: 0;
+}
+
+.pharma-layout-view-all-btn {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--pharma-blue);
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  transition: color 0.2s ease;
+}
+
+.pharma-layout-view-all-btn:hover {
+  color: var(--pharma-blue-hover);
+  text-decoration: underline;
+}
+
+/* Sticky Header Styling additions (prefixed) */
+.pharma-layout-announcement-bar {
+  background-color: var(--pharma-navy-dark);
+  color: var(--pharma-bg-white);
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: center;
+  padding: 0.5rem 0;
+}
+
+.pharma-layout-header-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--pharma-bg-white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid var(--pharma-border-color);
+}
+
+/* 2. Hero Section */
+.pharma-layout-hero {
+  background-color: var(--pharma-navy);
+  color: var(--pharma-bg-white);
+  padding: 3.5rem 0;
+}
+
+.pharma-layout-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.pharma-layout-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: rgba(16, 185, 129, 0.15);
+  color: var(--pharma-green);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.pharma-layout-hero-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--pharma-bg-white);
+  line-height: 1.25;
+  margin-bottom: 1rem;
+}
+
+.pharma-layout-hero-desc {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.pharma-layout-hero-ctas {
+  display: flex;
+  gap: 1rem;
+}
+
+.pharma-layout-btn-primary {
+  background-color: var(--pharma-blue);
+  color: var(--pharma-bg-white);
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.pharma-layout-btn-primary:hover {
+  background-color: var(--pharma-blue-hover);
+}
+
+.pharma-layout-btn-whatsapp {
+  background-color: var(--pharma-green);
+  color: var(--pharma-bg-white);
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.pharma-layout-btn-whatsapp:hover {
+  background-color: var(--pharma-green-hover);
+}
+
+/* Hero Right: Feature Card Stack */
+.pharma-layout-hero-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pharma-layout-hero-card {
+  background-color: var(--pharma-navy-dark);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.pharma-layout-hero-card:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.pharma-layout-hero-card-icon {
+  color: var(--pharma-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pharma-layout-hero-card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.pharma-layout-hero-card-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--pharma-bg-white);
+  margin: 0;
+}
+
+.pharma-layout-hero-card-label {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin-top: 0.15rem;
+}
+
+/* 3. Trust Feature Strip */
+.pharma-layout-trust-strip {
+  background-color: var(--pharma-bg-white);
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--pharma-border-color);
+}
+
+.pharma-layout-trust-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pharma-layout-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+  justify-content: center;
+  padding: 0 1rem;
+  border-right: 1px solid var(--pharma-border-color);
+}
+
+.pharma-layout-trust-item:last-child {
+  border-right: none;
+}
+
+.pharma-layout-trust-icon {
+  color: var(--pharma-blue);
+  display: flex;
+}
+
+.pharma-layout-trust-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.pharma-layout-trust-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pharma-navy);
+}
+
+.pharma-layout-trust-label {
+  font-size: 0.75rem;
+  color: var(--pharma-text-muted);
+}
+
+/* Grid layout for product lists (6 column responsive) */
+.pharma-layout-product-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.75rem;
+}
+
+@media (max-width: 1024px) {
+  .pharma-layout-product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .pharma-layout-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 4. Product Card Styling (Compact, Rounded, Subtle borders & shadows) */
+.pharma-layout-product-card {
+  background-color: var(--pharma-bg-white);
+  border: 1px solid var(--pharma-border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+  position: relative;
+}
+
+.pharma-layout-product-card:hover {
+  border-color: var(--pharma-blue);
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
+}
+
+.pharma-layout-product-card-link {
+  display: block;
+  text-decoration: none;
+}
+
+.pharma-layout-image-container {
+  height: 140px;
+  padding: 0.75rem;
+  background-color: #F9FAFB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.pharma-layout-discount-badge {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  background-color: var(--pharma-green-light);
+  color: var(--pharma-green-hover);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+}
+
+.pharma-layout-product-image {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.pharma-layout-product-body {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.pharma-layout-product-category {
+  font-size: 0.7rem;
+  color: var(--pharma-text-light);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.pharma-layout-product-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pharma-navy);
+  margin: 0 0 0.5rem 0;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 2.2rem;
+}
+
+.pharma-layout-product-title:hover {
+  color: var(--pharma-blue);
+}
+
+.pharma-layout-rating-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.pharma-layout-rating-text {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--pharma-text-muted);
+}
+
+.pharma-layout-price-container {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+.pharma-layout-sale-price {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--pharma-navy);
+}
+
+.pharma-layout-regular-price {
+  font-size: 0.75rem;
+  color: var(--pharma-text-light);
+  text-decoration: line-through;
+}
+
+.pharma-layout-price-unit {
+  font-size: 0.7rem;
+  color: var(--pharma-text-muted);
+  margin-left: auto;
+}
+
+.pharma-layout-card-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.35rem;
+  margin-top: auto;
+}
+
+.pharma-layout-btn-add-cart-compact {
+  background-color: var(--pharma-blue);
+  color: var(--pharma-bg-white);
+  border: none;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  transition: background-color 0.2s ease;
+}
+
+.pharma-layout-btn-add-cart-compact:hover {
+  background-color: var(--pharma-blue-hover);
+}
+
+.pharma-layout-btn-enquire-whatsapp {
+  background-color: var(--pharma-bg-light);
+  color: var(--pharma-navy);
+  border: 1px solid var(--pharma-border-color);
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  transition: background-color 0.2s ease;
+}
+
+.pharma-layout-btn-enquire-whatsapp:hover {
+  background-color: var(--pharma-border-color);
+}
+
+/* 6. Dark Stats Banner */
+.pharma-layout-stats-banner {
+  background-color: var(--pharma-navy);
+  color: var(--pharma-bg-white);
+  padding: 2.25rem 0;
+}
+
+.pharma-layout-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+}
+
+.pharma-layout-stat-item {
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pharma-layout-stat-item:last-child {
+  border-right: none;
+}
+
+.pharma-layout-stat-number {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--pharma-green);
+  margin-bottom: 0.25rem;
+}
+
+.pharma-layout-stat-desc {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+}
+
+/* 8. Blog Section */
+.pharma-layout-blog-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+}
+
+@media (max-width: 900px) {
+  .pharma-layout-blog-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pharma-layout-blog-featured-card {
+  border: 1px solid var(--pharma-border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--pharma-bg-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.pharma-layout-blog-featured-img {
+  height: 280px;
+  overflow: hidden;
+  background-color: var(--pharma-bg-light);
+}
+
+.pharma-layout-blog-featured-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pharma-layout-blog-featured-body {
+  padding: 1.5rem;
+}
+
+.pharma-layout-blog-meta {
+  font-size: 0.75rem;
+  color: var(--pharma-text-light);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pharma-layout-blog-featured-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--pharma-navy);
+  margin: 0 0 0.75rem 0;
+  line-height: 1.3;
+}
+
+.pharma-layout-blog-featured-excerpt {
+  font-size: 0.9rem;
+  color: var(--pharma-text-muted);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+}
+
+.pharma-layout-blog-readmore {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pharma-blue);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+/* Right side list */
+.pharma-layout-blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pharma-layout-blog-row-card {
+  display: flex;
+  gap: 1rem;
+  border: 1px solid var(--pharma-border-color);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: var(--pharma-bg-white);
+  padding: 0.75rem;
+}
+
+.pharma-layout-blog-row-img {
+  width: 100px;
+  height: 80px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.pharma-layout-blog-row-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pharma-layout-blog-row-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.pharma-layout-blog-row-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pharma-navy);
+  margin: 0 0 0.25rem 0;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 9. FAQ Section */
+.pharma-layout-faq-accordion {
+  max-width: 650px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.pharma-layout-faq-card {
+  border: 1px solid var(--pharma-border-color);
+  border-radius: 8px;
+  background-color: var(--pharma-bg-white);
+  overflow: hidden;
+}
+
+.pharma-layout-faq-header {
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.pharma-layout-faq-question {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--pharma-navy);
+  margin: 0;
+}
+
+.pharma-layout-faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+  padding: 0 1.25rem;
+  font-size: 0.85rem;
+  color: var(--pharma-text-muted);
+  line-height: 1.5;
+}
+
+.pharma-layout-faq-card-active .pharma-layout-faq-answer {
+  max-height: 200px;
+  padding-bottom: 1rem;
+}
+
+.pharma-layout-faq-icon {
+  color: var(--pharma-navy);
+  transition: transform 0.2s ease;
+}
+
+.pharma-layout-faq-card-active .pharma-layout-faq-icon {
+  transform: rotate(180deg);
+}
+
+/* 10. Footer Styling (Rebuilt dark footer layout) */
+.pharma-layout-footer {
+  background-color: var(--pharma-navy-dark);
+  color: var(--pharma-bg-white);
+  padding: 3rem 0 1.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.pharma-layout-footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.6fr 0.6fr 0.6fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .pharma-layout-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .pharma-layout-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pharma-layout-footer-logo-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pharma-layout-footer-logo {
+  max-height: 40px;
+  object-fit: contain;
+  align-self: flex-start;
+}
+
+.pharma-layout-footer-desc {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.5;
+}
+
+.pharma-layout-footer-heading {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--pharma-bg-white);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pharma-layout-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.pharma-layout-footer-link {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.pharma-layout-footer-link:hover {
+  color: var(--pharma-green);
+}
+
+.pharma-layout-footer-rating-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pharma-layout-rating-card {
+  background-color: var(--pharma-navy);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.pharma-layout-rating-card-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pharma-bg-white);
+  margin-bottom: 0.35rem;
+}
+
+.pharma-layout-trust-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.pharma-layout-badge-img {
+  height: 24px;
+  object-fit: contain;
+  opacity: 0.75;
+}
+
+.pharma-layout-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.pharma-layout-copyright {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* Skeletons */
+.pharma-layout-skeleton-card {
+  border: 1px solid var(--pharma-border-color);
+  border-radius: 12px;
+  height: 260px;
+  background-color: var(--pharma-bg-white);
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.pharma-layout-skeleton-image {
+  height: 120px;
+  background-color: #F3F4F6;
+  border-radius: 8px;
+}
+
+.pharma-layout-skeleton-title {
+  height: 14px;
+  background-color: #F3F4F6;
+  width: 80%;
+  border-radius: 4px;
+}
+
+.pharma-layout-skeleton-price {
+  height: 14px;
+  background-color: #F3F4F6;
+  width: 40%;
+  border-radius: 4px;
+}
+
+.pharma-layout-skeleton-button {
+  height: 28px;
+  background-color: #F3F4F6;
+  width: 100%;
+  border-radius: 4px;
+  margin-top: auto;
+}
+
+/* Featured Categories Grid (Compact) */
+.pharma-layout-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .pharma-layout-category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.pharma-layout-category-card {
+  border: 1px solid var(--pharma-border-color);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: var(--pharma-bg-white);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+
+.pharma-layout-category-card:hover {
+  border-color: var(--pharma-blue);
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.05);
+}
+
+.pharma-layout-category-img-container {
+  height: 120px;
+  background-color: #F9FAFB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.pharma-layout-category-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pharma-layout-category-body {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.pharma-layout-category-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--pharma-navy);
+  margin: 0 0 0.25rem 0;
+}
+
+.pharma-layout-category-metadata {
+  font-size: 0.75rem;
+  color: var(--pharma-text-light);
+  margin-bottom: 0.75rem;
+  flex-grow: 1;
+}
+
+.pharma-layout-category-btn {
+  background-color: var(--pharma-blue);
+  color: var(--pharma-bg-white);
+  border: none;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.5rem;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+}
+
+.pharma-layout-category-btn:hover {
+  background-color: var(--pharma-blue-hover);
+}
+
+/* Responsiveness for Hero */
+@media (max-width: 850px) {
+  .pharma-layout-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* Responsiveness for Trust Strip */
+@media (max-width: 768px) {
+  .pharma-layout-trust-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .pharma-layout-trust-item {
+    border-right: none;
+    border-bottom: 1px solid var(--pharma-border-color);
+    padding-bottom: 1rem;
+    width: 100%;
+  }
+  .pharma-layout-trust-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+/* Responsiveness for Stats strip */
+@media (max-width: 640px) {
+  .pharma-layout-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 1rem;
+  }
+  .pharma-layout-stat-item {
+    border-right: none;
+  }
+  .pharma-layout-stat-item:nth-child(odd) {
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}

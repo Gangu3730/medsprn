@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShoppingCart, Phone, Star } from 'lucide-react';
 import { useCart } from '../context/CartContext';
-import './ProductCard.css';
+import '../styles/pharma-layout.css';
 
 const ProductCard = ({ product }) => {
   const { addToCart } = useCart();
@@ -22,14 +22,14 @@ const ProductCard = ({ product }) => {
   const whatsappMessage = encodeURIComponent(`Hi Ameridrugs support, I am interested in inquiring about "${product.name}". Please let me know its availability and shipping process.`);
 
   return (
-    <div className="card-premium product-card">
-      <Link to={`/product/${product.id}`} className="product-card-link">
-        <div className="product-image-container">
-          {isOnSale && <span className="discount-badge">Save Choice</span>}
+    <div className="pharma-layout-product-card">
+      <Link to={`/product/${product.id}`} className="pharma-layout-product-card-link">
+        <div className="pharma-layout-image-container">
+          {isOnSale && <span className="pharma-layout-discount-badge">Save Choice</span>}
           <img 
             src={imgUrl} 
             alt={product.name} 
-            className="product-image" 
+            className="pharma-layout-product-image" 
             loading="lazy" 
             onError={(e) => {
               e.target.onerror = null;
@@ -39,46 +39,46 @@ const ProductCard = ({ product }) => {
         </div>
       </Link>
 
-      <div className="product-card-body">
-        <span className="product-category">{categoryName}</span>
-        <Link to={`/product/${product.id}`}>
-          <h3 className="product-title" title={product.name}>{product.name}</h3>
+      <div className="pharma-layout-product-body">
+        <span className="pharma-layout-product-category">{categoryName}</span>
+        <Link to={`/product/${product.id}`} style={{ textDecoration: 'none' }}>
+          <h3 className="pharma-layout-product-title" title={product.name}>{product.name}</h3>
         </Link>
 
-        <div className="product-rating">
-          <Star size={13} className="star-icon filled" />
-          <Star size={13} className="star-icon filled" />
-          <Star size={13} className="star-icon filled" />
-          <Star size={13} className="star-icon filled" />
-          <Star size={13} className="star-icon filled" />
-          <span className="rating-text">5.0</span>
-        </div>
-
-        <div className="product-price-wrapper">
-          <div className="price-box">
-            <span className="sale-price">{currencySymbol}{displayPrice}</span>
-            {isOnSale && <span className="reg-price">{currencySymbol}{displayRegPrice}</span>}
+        <div className="pharma-layout-rating-wrapper">
+          <div style={{ display: 'flex', color: '#F59E0B' }}>
+            <Star size={11} fill="#F59E0B" stroke="#F59E0B" />
+            <Star size={11} fill="#F59E0B" stroke="#F59E0B" />
+            <Star size={11} fill="#F59E0B" stroke="#F59E0B" />
+            <Star size={11} fill="#F59E0B" stroke="#F59E0B" />
+            <Star size={11} fill="#F59E0B" stroke="#F59E0B" />
           </div>
-          <span className="unit-text">per pack</span>
+          <span className="pharma-layout-rating-text">5.0</span>
         </div>
 
-        <div className="product-card-actions">
+        <div className="pharma-layout-price-container">
+          <span className="pharma-layout-sale-price">{currencySymbol}{displayPrice}</span>
+          {isOnSale && <span className="pharma-layout-regular-price">{currencySymbol}{displayRegPrice}</span>}
+          <span className="pharma-layout-price-unit">per pack</span>
+        </div>
+
+        <div className="pharma-layout-card-actions">
           <button 
-            className="btn-add-cart" 
+            className="pharma-layout-btn-add-cart-compact" 
             onClick={() => addToCart(product, 1)}
             aria-label="Add to Cart"
           >
-            <ShoppingCart size={15} /> <span>Add to Cart</span>
+            <ShoppingCart size={13} /> <span>Add to Cart</span>
           </button>
           
           <a 
             href={`https://wa.me/917573828688?text=${whatsappMessage}`}
-            className="btn-whatsapp-card"
+            className="pharma-layout-btn-enquire-whatsapp"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Enquire on WhatsApp"
           >
-            <Phone size={15} /> <span>Enquire</span>
+            <Phone size={13} /> <span>Enquire</span>
           </a>
         </div>
       </div>
